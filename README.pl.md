@@ -1,6 +1,6 @@
 # 🧪 Z AI czy bez AI: eksperyment badawczy
 
-🌐 [English](README.md) · [Türkçe](README.tr.md) · **Polski**
+🌐 [English](README.md) · **Polski**
 
 **QMAN · Quality Management & Software Engineering, zajęcia prowadzone przez studentów**
 
