@@ -1,6 +1,6 @@
 # 🧪 AI vs. No AI: A Research Experiment
 
-**QMAN · Quality Management & Empirical Software Engineering, student-hosted session**
+**QMAN · Quality Management & Software Engineering, student-hosted session**
 
 Today you are not just learning about empirical software engineering, you are **the subjects of an experiment**. Thank you for helping us!
 
