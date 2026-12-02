@@ -12,21 +12,18 @@ You will research two short physics topics: **one with AI and one without**. Aft
 
 ## 👥 1. Find your group
 
-The hosts will tell you whether you are in **Group 1** or **Group 2**.
+The hosts give you a **participant ID** such as **A3** or **B12**. The letter is your group.
 
 | | Round 1 · Meissner effect | Round 2 · Superfluidity |
 |---|---|---|
-| **Group 1** | 🤖 **With AI** | 📚 **Without AI** |
-| **Group 2** | 📚 **Without AI** | 🤖 **With AI** |
+| **Group A** | 🤖 **With AI** | 📚 **Without AI** |
+| **Group B** | 📚 **Without AI** | 🤖 **With AI** |
 
 Everyone works on the same topic at the same time. Only the method is different.
 
-## 🔑 2. Create your anonymous code
+## 🔑 2. Remember your participant ID
 
-You need it in **both** quizzes so we can match your results. Write it down now.
-
-> **Your code** = first 2 letters of your first name + your birth day (2 digits)
-> Example: Anna, born on the 7th → **AN07**
+Enter the **same ID** (e.g. **A3**) in **both** quizzes so we can match your results. Write it down now.
 
 ---
 
@@ -70,7 +67,7 @@ The hosts keep the time. Open a quiz only when they tell you to.
 
 ## 🔒 5. Privacy
 
-- Results are **anonymous**: only your code, no names or student numbers.
+- Results are **anonymous**: only your participant ID, no names or student numbers. The hosts do not write down who got which ID.
 - The data is used only for this class session.
 - The quizzes are **not graded** for your course.
 
