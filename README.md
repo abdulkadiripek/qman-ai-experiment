@@ -6,7 +6,7 @@ Today you are not just learning about empirical software engineering, you are **
 
 **Research question:** *Does using AI make research more effective?*
 
-You will research two short physics topics: **one with AI and one without**. After each topic you take a short quiz. We compare the results at the end.
+You will research two short computer science topics: **one with AI and one without**. After each topic you take a short quiz. We compare the results at the end.
 
 ---
 
@@ -16,7 +16,7 @@ The hosts give you a **participant ID** such as **A3** or **B12**. The **letter 
 
 > **A** = AI in round 1, no AI in round 2 · **B** = no AI in round 1, AI in round 2
 
-| | Round 1 · Meissner effect | Round 2 · Superfluidity |
+| | Round 1 · Cuckoo hashing | Round 2 · Tri-color marking |
 |---|---|---|
 | **Group A** | 🤖 **With AI** | 📚 **Without AI** |
 | **Group B** | 📚 **Without AI** | 🤖 **With AI** |
@@ -34,10 +34,10 @@ Enter the **same ID** (e.g. **A3**) in **both** quizzes so we can match your res
 | Time | Step | Link |
 |---|---|---|
 | 0–3 | Introduction | |
-| 3–17 | **Round 1: research the Meissner effect** (14 min) | |
-| 17–24 | **Quiz 1** (7 min) | 👉 **[Quiz 1 · Meissner effect](https://forms.gle/W2X1e51J59E83arVA)** |
-| 24–38 | **Round 2: research superfluidity** (14 min) | |
-| 38–45 | **Quiz 2** (7 min) | 👉 **[Quiz 2 · Superfluidity](https://forms.gle/yLMSVWJurquhFpR48)** |
+| 3–17 | **Round 1: research cuckoo hashing** (14 min) | |
+| 17–24 | **Quiz 1** (7 min) | 👉 **[Quiz 1 · Cuckoo hashing](https://forms.gle/W2X1e51J59E83arVA)** |
+| 24–38 | **Round 2: research tri-color marking** (14 min) | |
+| 38–45 | **Quiz 2** (7 min) | 👉 **[Quiz 2 · Tri-color marking](https://forms.gle/yLMSVWJurquhFpR48)** |
 
 The hosts keep the time. Open a quiz only when they tell you to: seeing the questions early would spoil the experiment.
 
@@ -52,17 +52,16 @@ The hosts keep the time. Open a quiz only when they tell you to: seeing the ques
 ### 📚 When you research WITHOUT AI
 - **No AI tools at all**: no chatbots, no Copilot, and no AI summaries anywhere (search engines, YouTube, browser assistants).
 - Google shows an "AI Overview" at the top. **Do not use it.** Use Wikipedia, textbooks, lecture notes, articles or videos.
-- Tip: Google's **Web** tab has no AI summary: [Meissner effect](https://www.google.com/search?udm=14&q=meissner+effect) · [Superfluidity](https://www.google.com/search?udm=14&q=superfluid+helium)
+- Tip: Google's **Web** tab has no AI summary: [Cuckoo hashing](https://www.google.com/search?udm=14&q=cuckoo+hashing) · [Tri-color marking](https://www.google.com/search?udm=14&q=tri-color+marking+garbage+collection)
 
 ### 📝 During research (both rounds)
-- **Take notes**, ideally in a text editor: you will paste them into the quiz at the end, and typing up paper notes costs quiz time.
-- Aim to **understand the mechanism**. Many questions ask *"what happens if...?"*, not just definitions.
-- At the end of the quiz you paste (or type) your notes into the form. An AI rubric will evaluate *how* you worked, not your handwriting or English.
+- Aim to **understand the mechanism**. Questions ask *"what happens if...?"* and *"why?"*, not just definitions.
 
 ### ✍️ During the quiz
 - **Closed book:** close your notes, the AI and all other tabs. Answer from memory.
+- First, rate **how much you knew about the topic before today** (1 = never heard of it, 5 = could explain it well).
+- Each quiz has **4 questions**: 2 multiple choice and 2 short open answers. For the open ones, a few sentences in your own words are enough; we grade the idea, not your English.
 - After each question, rate **how confident you are** (1 = guessing, 5 = certain). Be honest. Confidence is part of the data.
-- Paste your notes into the last field **after** you finish the questions.
 - Be honest about the rules. If you broke one (e.g. used AI when you shouldn't), say so in the last question. It will **not** affect anything, but it keeps the data clean.
 
 ---
@@ -79,7 +78,7 @@ The hosts keep the time. Open a quiz only when they tell you to: seeing the ques
 
 | Round | Topic | One-line hint |
 |---|---|---|
-| 1 | **Meissner effect** | Why can a magnet float above a superconductor? |
-| 2 | **Superfluidity** (liquid helium) | What happens to a liquid with zero viscosity? |
+| 1 | **Cuckoo hashing** | How can a hash table keep lookups fast even in the worst case? |
+| 2 | **Tri-color marking** (garbage collection) | How does a garbage collector find garbage while the program keeps running? |
 
 Good luck! 🍀
