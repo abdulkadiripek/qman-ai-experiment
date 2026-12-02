@@ -4,9 +4,9 @@
 
 **QMAN · Quality Management & Software Engineering, student-hosted session**
 
-Today you are **the subjects of an experiment**. Thank you for helping us!
+Today you'll **take part in our experiment.** Thank you for helping us!
 
-**Research question:** *Do you learn a new topic better in 14 minutes with AI or without it?*
+**Research question:** *Do you learn a new topic better with AI or without it?*
 
 You will study two short computer science topics that almost no one knows: **one with AI and one without**. After each topic you take a short quiz.
 
@@ -14,7 +14,7 @@ You will study two short computer science topics that almost no one knows: **one
 
 ## 👥 1. Groups and timeline (about 45 min)
 
-We give you a **participant ID** such as **A3** or **B12**. The **letter is your group**. Enter the **same ID in both quizzes**, so write it down.
+We give you a **participant ID** such as **A3** or **B5**. The **letter is your group**. Enter the **same ID in both quizzes**.
 
 | | Round 1 · Cuckoo hashing | Round 2 · Tri-color marking |
 |---|---|---|
@@ -23,7 +23,7 @@ We give you a **participant ID** such as **A3** or **B12**. The **letter is your
 
 | Step | What happens | Duration | Link |
 |---|---|---|---|
-| 1 | Introduction and IDs | 3 min | |
+| 1 | Introduction and IDs | - | |
 | 2 | **Round 1: study cuckoo hashing** | 14 min | |
 | 3 | **Quiz 1** | 7 min | 👉 **[Quiz 1 · Cuckoo hashing](https://forms.gle/W2X1e51J59E83arVA)** |
 | 4 | **Round 2: study tri-color marking**. **Groups switch.** | 14 min | |
@@ -47,6 +47,6 @@ Open a quiz only when we tell you to: seeing the questions early would spoil the
 
 ## 🔒 3. Privacy
 
-Results are **anonymous**: only your participant ID, no names. We do not write down who got which ID. The data is used only for this class session, and the quizzes are **not graded** for your course.
+Results are **anonymous**: only your participant ID, no names. We do not write down who got which ID. The data is used only for this class session.
 
 Thank you and good luck! 🍀

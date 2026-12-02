@@ -6,7 +6,7 @@
 
 Dzisiaj jesteście **uczestnikami eksperymentu**. Dziękujemy za pomoc!
 
-**Pytanie badawcze:** *Czy w 14 minut lepiej uczysz się nowego tematu z AI, czy bez niego?*
+**Pytanie badawcze:** *Czy lepiej uczysz się nowego tematu z AI, czy bez niego?*
 
 Będziecie uczyć się dwóch krótkich tematów z informatyki, których prawie nikt nie zna: **jednego z AI, drugiego bez AI**. Po każdym temacie jest krótki quiz. Quizy są po angielsku.
 
@@ -14,7 +14,7 @@ Będziecie uczyć się dwóch krótkich tematów z informatyki, których prawie 
 
 ## 👥 1. Grupy i harmonogram (ok. 45 min)
 
-Dostajecie od nas **identyfikator uczestnika**, np. **A3** albo **B12**. **Litera to wasza grupa**. Wpiszcie **ten sam identyfikator w obu quizach**, więc go zapiszcie.
+Dostajecie od nas **identyfikator uczestnika**, np. **A3** albo **B5**. **Litera to wasza grupa**. Wpiszcie **ten sam identyfikator w obu quizach**.
 
 | | Runda 1 · Cuckoo hashing | Runda 2 · Tri-color marking |
 |---|---|---|
@@ -23,7 +23,7 @@ Dostajecie od nas **identyfikator uczestnika**, np. **A3** albo **B12**. **Liter
 
 | Krok | Co się dzieje | Czas | Link |
 |---|---|---|---|
-| 1 | Wprowadzenie i identyfikatory | 3 min | |
+| 1 | Wprowadzenie i identyfikatory | - | |
 | 2 | **Runda 1: nauka o cuckoo hashing** | 14 min | |
 | 3 | **Quiz 1** | 7 min | 👉 **[Quiz 1 · Cuckoo hashing](https://forms.gle/W2X1e51J59E83arVA)** |
 | 4 | **Runda 2: nauka o tri-color marking**. **Grupy zamieniają się.** | 14 min | |
