@@ -1,20 +1,22 @@
 # 🧪 AI vs. No AI: A Research Experiment
 
-**QMAN · Quality Management & Empirical Software Engineering, student-hosted session**
+**QMAN · Quality Management & Software Engineering, student-hosted session**
 
-Today you are not just learning about empirical software engineering, you are **the subjects of an experiment**.
+Today you'll take part in our experiment. Thank you for helping us!
 
 **Research question:** *Does using AI make research more effective?*
 
-You will research two short physics topics: **one with AI and one without**. After each topic you take a short quiz. We compare the results at the end.
+You will research two short physics topics: **one with AI and one without**. We chose topics that almost no one knows, so everyone starts from zero.
+
+After each topic you take a short quiz. We compare your **quiz scores** at the end.
 
 ---
 
-## 👥 1. Find your group
+## 👥 1. Groups
 
-The hosts give you a **participant ID** such as **A3** or **B12**. The **letter is your group**; the number only identifies you.
+We will give you a **participant ID** such as **A3** or **B5**. The **letter is your group**. The number only identifies you.
 
-> **A** = AI in round 1, no AI in round 2 · **B** = no AI in round 1, AI in round 2
+Your group decides when you use AI:
 
 | | Round 1 · Meissner effect | Round 2 · Superfluidity |
 |---|---|---|
@@ -23,23 +25,25 @@ The hosts give you a **participant ID** such as **A3** or **B12**. The **letter 
 
 Everyone works on the same topic at the same time. Only the method is different.
 
-## 🔑 2. Remember your participant ID
+--- 
 
-Enter the **same ID** (e.g. **A3**) in **both** quizzes so we can match your results. Write it down now.
+## 🔑 2. Your ID
+
+Enter the **same ID** (e.g. **A3**) in **both** quizzes so we can match your results. 
 
 ---
 
-## ⏱️ 3. Timeline (45 min)
+## ⏱️ 3. Timeline (about 45 min)
 
-| Time | Step | Link |
-|---|---|---|
-| 0–3 | Introduction | |
-| 3–17 | **Round 1: research the Meissner effect** (14 min) | |
-| 17–24 | **Quiz 1** (7 min) | 👉 **[Quiz 1 · Meissner effect](https://forms.gle/W2X1e51J59E83arVA)** |
-| 24–38 | **Round 2: research superfluidity** (14 min) | |
-| 38–45 | **Quiz 2** (7 min) | 👉 **[Quiz 2 · Superfluidity](https://forms.gle/yLMSVWJurquhFpR48)** |
+| Step | What happens | Duration | Link |
+|---|---|---|---|
+| 1 | Introduction and IDs | - | |
+| 2 | **Round 1: research the Meissner effect** | 14 min | |
+| 3 | **Quiz 1** | 7 min | 👉 **[Quiz 1 · Meissner effect](https://forms.gle/W2X1e51J59E83arVA)** |
+| 4 | **Round 2: research superfluidity**. **Groups switch: A without AI, B with AI.** | 14 min | |
+| 5 | **Quiz 2** | 7 min | 👉 **[Quiz 2 · Superfluidity](https://forms.gle/yLMSVWJurquhFpR48)** |
 
-The hosts keep the time. Open a quiz only when they tell you to: seeing the questions early would spoil the experiment.
+We keep the time. Open a quiz only when we tell you to: seeing the questions early would spoil the experiment.
 
 ---
 
@@ -51,13 +55,13 @@ The hosts keep the time. Open a quiz only when they tell you to: seeing the ques
 
 ### 📚 When you research WITHOUT AI
 - **No AI tools at all**: no chatbots, no Copilot, and no AI summaries anywhere (search engines, YouTube, browser assistants).
-- Google shows an "AI Overview" at the top. **Do not use it.** Use Wikipedia, textbooks, lecture notes, articles or videos.
+- Google shows an "AI Overview" at the top. **Do not use it.** Use Wikipedia, articles or videos.
 - Tip: Google's **Web** tab has no AI summary: [Meissner effect](https://www.google.com/search?udm=14&q=meissner+effect) · [Superfluidity](https://www.google.com/search?udm=14&q=superfluid+helium)
 
+
 ### 📝 During research (both rounds)
-- **Take notes**, ideally in a text editor: you will paste them into the quiz at the end, and typing up paper notes costs quiz time.
+- You may take notes if it helps you. We do not collect them.
 - Aim to **understand the mechanism**. Many questions ask *"what happens if...?"*, not just definitions.
-- At the end of the quiz you paste (or type) your notes into the form. An AI rubric will evaluate *how* you worked, not your handwriting or English.
 
 ### ✍️ During the quiz
 - **Closed book:** close your notes, the AI and all other tabs. Answer from memory.
@@ -69,17 +73,16 @@ The hosts keep the time. Open a quiz only when they tell you to: seeing the ques
 
 ## 🔒 5. Privacy
 
-- Results are **anonymous**: only your participant ID, no names or student numbers. The hosts do not write down who got which ID.
-- The data is used only for this class session.
-- The quizzes are **not graded** for your course.
+- Results are **anonymous**: only your participant ID.
+- The data is used only for our class presentation and report.
 
 ---
 
-## 🎯 Topics
+## 🎯 6. Topics
 
 | Round | Topic | One-line hint |
 |---|---|---|
 | 1 | **Meissner effect** | Why can a magnet float above a superconductor? |
 | 2 | **Superfluidity** (liquid helium) | What happens to a liquid with zero viscosity? |
 
-Good luck! 🍀
+Thank you and good luck! 🍀
