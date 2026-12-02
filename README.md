@@ -12,7 +12,9 @@ You will research two short physics topics: **one with AI and one without**. Aft
 
 ## 👥 1. Find your group
 
-The hosts give you a **participant ID** such as **A3** or **B12**. The letter is your group.
+The hosts give you a **participant ID** such as **A3** or **B12**. The **letter is your group**; the number only identifies you.
+
+> **A** = AI in round 1, no AI in round 2 · **B** = no AI in round 1, AI in round 2
 
 | | Round 1 · Meissner effect | Round 2 · Superfluidity |
 |---|---|---|
@@ -37,7 +39,7 @@ Enter the **same ID** (e.g. **A3**) in **both** quizzes so we can match your res
 | 24–38 | **Round 2: research superfluidity** (14 min) | |
 | 38–45 | **Quiz 2** (7 min) | 👉 **[Quiz 2 · Superfluidity](https://forms.gle/yLMSVWJurquhFpR48)** |
 
-The hosts keep the time. Open a quiz only when they tell you to.
+The hosts keep the time. Open a quiz only when they tell you to: seeing the questions early would spoil the experiment.
 
 ---
 
@@ -48,18 +50,18 @@ The hosts keep the time. Open a quiz only when they tell you to.
 - You may also open web pages.
 
 ### 📚 When you research WITHOUT AI
-- **No AI tools at all**: no chatbots, no Copilot, and no AI summaries in search engines.
+- **No AI tools at all**: no chatbots, no Copilot, and no AI summaries anywhere (search engines, YouTube, browser assistants).
 - Google shows an "AI Overview" at the top. **Do not use it.** Use Wikipedia, textbooks, lecture notes, articles or videos.
-- Tip: search with [Google "Web" results only](https://www.google.com/search?udm=14&q=meissner+effect) (no AI summary).
+- Tip: Google's **Web** tab has no AI summary: [Meissner effect](https://www.google.com/search?udm=14&q=meissner+effect) · [Superfluidity](https://www.google.com/search?udm=14&q=superfluid+helium)
 
 ### 📝 During research (both rounds)
-- **Take notes** in any text editor or on paper.
+- **Take notes**, ideally in a text editor: you will paste them into the quiz at the end, and typing up paper notes costs quiz time.
 - Aim to **understand the mechanism**. Many questions ask *"what happens if...?"*, not just definitions.
 - At the end of the quiz you paste (or type) your notes into the form. An AI rubric will evaluate *how* you worked, not your handwriting or English.
 
 ### ✍️ During the quiz
 - **Closed book:** close your notes, the AI and all other tabs. Answer from memory.
-- After each question, rate **how confident you are (1–5)**. Be honest. Confidence is part of the data.
+- After each question, rate **how confident you are** (1 = guessing, 5 = certain). Be honest. Confidence is part of the data.
 - Paste your notes into the last field **after** you finish the questions.
 - Be honest about the rules. If you broke one (e.g. used AI when you shouldn't), say so in the last question. It will **not** affect anything, but it keeps the data clean.
 
