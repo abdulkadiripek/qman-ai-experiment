@@ -1,5 +1,7 @@
 # 🧪 AI vs. No AI: A Research Experiment
 
+🌐 **English** · [Türkçe](README.tr.md) · [Polski](README.pl.md)
+
 **QMAN · Quality Management & Software Engineering, student-hosted session**
 
 Today you are **the subjects of an experiment**. Thank you for helping us!
