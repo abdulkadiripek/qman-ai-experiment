@@ -36,9 +36,9 @@ You need it in **both** quizzes so we can match your results. Write it down now.
 |---|---|---|
 | 0–3 | Introduction | |
 | 3–17 | **Round 1: research the Meissner effect** (14 min) | |
-| 17–24 | **Quiz 1** (7 min) | 👉 **[Quiz 1 · Meissner effect](FORM_LINK_1)** |
+| 17–24 | **Quiz 1** (7 min) | 👉 **[Quiz 1 · Meissner effect](https://forms.gle/W2X1e51J59E83arVA)** |
 | 24–38 | **Round 2: research superfluidity** (14 min) | |
-| 38–45 | **Quiz 2** (7 min) | 👉 **[Quiz 2 · Superfluidity](FORM_LINK_2)** |
+| 38–45 | **Quiz 2** (7 min) | 👉 **[Quiz 2 · Superfluidity](https://forms.gle/yLMSVWJurquhFpR48)** |
 
 The hosts keep the time. Open a quiz only when they tell you to.
 
